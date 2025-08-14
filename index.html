@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Web Layout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Responsive Design Assignment</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <main class="grid-container">
+        <section class="grid-item content-area">
+            <h2>Main Content Section</h2>
+            <p>This is the main content of the page. It's a key section that will take up more space on larger screens and adapt on smaller ones.</p>
+            <p>Using CSS Grid for this container allows us to define a two-dimensional layout with both rows and columns, making it perfect for complex page structures.</p>
+        </section>
+
+        <aside class="grid-item sidebar-area">
+            <h2>Sidebar</h2>
+            <ul>
+                <li><a href="#">Link 1</a></li>
+                <li><a href="#">Link 2</a></li>
+                <li><a href="#">Link 3</a></li>
+            </ul>
+        </aside>
+
+        <article class="grid-item card-flex-container">
+            <h3>Featured Items</h3>
+            <div class="flex-item">Item 1</div>
+            <div class="flex-item">Item 2</div>
+            <div class="flex-item">Item 3</div>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Responsive Web Design</p>
+    </footer>
+</body>
+</html>
